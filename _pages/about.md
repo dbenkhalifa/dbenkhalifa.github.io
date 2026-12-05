@@ -36,7 +36,7 @@ My research interests lie at the intersection of formal methods and embedded sys
   </div>
 </div>
 
-## News
+## News (as of Dec. 5, 2026)
 {: #news}
 - I will  give a talk at [the First ONNX Meetup in Europe](https://onnx.ai/meetups/europe-dec2026.html).
 - 📢 New internship offer (M2): **Extending Constraint-Based Neural Network Quantization for FPGA Deployment**. See the [description (PDF)](/files/DNN_quantization_M2_internship.pdf).
